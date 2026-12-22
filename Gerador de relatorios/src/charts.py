@@ -1,7 +1,7 @@
 import matplotlib.pyplot as plt
 
 
-def gerar_grafico_vendas_por_mes(vendas_por_mes):
+def gerar_grafico_vendas_por_mes(vendas_por_mes, caminho_saida):
     meses = vendas_por_mes.index.astype(str)
     valores = vendas_por_mes.values
 
@@ -13,5 +13,5 @@ def gerar_grafico_vendas_por_mes(vendas_por_mes):
     plt.grid(True)
 
     plt.tight_layout()
-    plt.savefig("vendas_por_mes.png")
+    plt.savefig(caminho_saida)
     plt.close()
