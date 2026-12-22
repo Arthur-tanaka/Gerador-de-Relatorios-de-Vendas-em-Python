@@ -1,61 +1,64 @@
-# A aplicação realiza a leitura de um arquivo CSV contendo dados de vendas, processa as informações para gerar métricas relevantes e entrega os resultados em um relatório em PDF, incluindo visualização gráfica.
+# 📊 Gerador de Relatórios de Vendas em Python
 
-💻 Como Executar
+Lê um arquivo CSV com dados de vendas, calcula métricas e gera um relatório em PDF com gráfico mensal.
 
-1. TENHA O PYTHON 3 INSTALADO EM SEU COMPUTADOR
+## 🔧 Funcionalidades
 
-2. UTILIZE UMA IDE, DE PREFERÊNCIA VSCODE
+- Leitura de vendas a partir de um CSV de exemplo
+- Cadastro opcional de novas vendas pelo terminal
+- Cálculo de métricas:
+  - total faturado
+  - média de vendas
+  - maior e menor venda
+  - vendas agregadas por mês
+- Gráfico mensal de vendas com Matplotlib
+- Relatório em PDF com resumo e gráfico
 
-3. CLONE OU BAIXE O REPOSITÓRIO
+## 💻 Como executar
 
-4. COM O ARQUIVO ABERTO ABRA O TERMINAL COM O CTRL + J E EXECUTE OS COMANDOS:
+É necessário ter o Python 3.12 ou superior instalado.
 
-pip install matplotlib
+```bash
+git clone https://github.com/Arthur-tanaka/Gerador-de-Relatorios-de-Vendas-em-Python.git
+cd Gerador-de-Relatorios-de-Vendas-em-Python
+pip install -r requirements.txt
+python "Gerador de relatorios/src/main.py"
+```
 
-pip install pandas
+Ao iniciar, o programa pergunta se você quer cadastrar novas vendas:
 
-5. EXECUTE O ARQUIVO **MAIN.PY**
+- **n**: usa os dados de exemplo de `data/vendas.csv`;
+- **s**: pede as vendas no terminal e salva em `data/vendas_cadastradas.csv`, sem alterar o exemplo. Um novo cadastro substitui o anterior.
 
-6. O ARQUIVO PDF É GERADO LOGO A BAIXO DA PASTA SRC
+O relatório é salvo em `Gerador de relatorios/reports/relatorio.pdf`, junto com o gráfico `vendas_por_mes.png`.
 
-🔧 Funcionalidades
-Leitura de dados a partir de arquivo CSV
-Cálculo de métricas:
+## 📄 Formato do CSV
 
-Total faturado
+| Coluna | Exemplo |
+|--------|---------|
+| `data` | `2024-01-05` |
+| `produto` | `Teclado Mecânico` |
+| `categoria` (opcional, não usada nos cálculos) | `Periféricos` |
+| `quantidade` | `2` |
+| `preco_unitario` | `350.00` |
 
-Média de vendas
+## 🗂️ Estrutura
 
-Maior e menor venda
+- `main.py`: ponto de entrada
+- `input_csv.py`: cadastro de vendas pelo terminal
+- `reader.py`: leitura do CSV
+- `analyzer.py`: cálculo das métricas
+- `charts.py`: geração do gráfico
+- `pdf.py`: geração do PDF
 
-Vendas agregadas por mês
+## 🛠️ Tecnologias
 
-Geração de gráfico mensal de vendas com matplotlib
+Python, Pandas, Matplotlib e FPDF.
 
-Criação automática de relatório em PDF com resumo e gráfico
+## 🧠 Aprendizados
 
-Código organizado em módulos, seguindo boas práticas de separação de responsabilidades.
-
-🛠️ Tecnologias utilizadas:
-
-Python
-
-Pandas
-
-Matplotlib
-
-FPDF.
-
-🧠 Aprendizados
-
-Durante o desenvolvimento, foram praticados conceitos importantes como:
-
-Manipulação e análise de dados com Pandas
-
-Tratamento de erros e depuração
-
-Organização de projetos em camadas
-
-Geração de relatórios automatizados
-
-Integração entre análise de dados, visualização e entrega final.
+- Manipulação e análise de dados com Pandas
+- Tratamento de erros e depuração
+- Organização de projetos em camadas
+- Geração de relatórios automatizados
+- Integração entre análise de dados, visualização e entrega final
