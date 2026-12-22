@@ -2,7 +2,7 @@ from fpdf import FPDF
 from datetime import datetime
 
 
-def gerar_pdf(metricas):
+def gerar_pdf(metricas, caminho_grafico, caminho_saida):
     pdf = FPDF()
     pdf.add_page()
 
@@ -34,7 +34,7 @@ def gerar_pdf(metricas):
     pdf.set_font("Arial", "B", 12)
     pdf.cell(0, 10, "Vendas por mês", ln=True)
     pdf.ln(5)
-    pdf.image("vendas_por_mes.png", x=15, w=180)
+    pdf.image(str(caminho_grafico), x=15, w=180)
 
 
-    pdf.output("relatorio.pdf")
+    pdf.output(str(caminho_saida))

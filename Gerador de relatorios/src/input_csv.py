@@ -1,7 +1,7 @@
 import pandas as pd
 from datetime import datetime
 
-def criar_csv_interativo(caminho_saida="data/vendas.csv"):
+def criar_csv_interativo(caminho_saida):
     vendas=[]
 
     print("=== Cadastro de vendas ===")

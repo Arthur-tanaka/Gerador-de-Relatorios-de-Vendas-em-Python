@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Arquivos gerados pelo programa
+Gerador de relatorios/reports/
+Gerador de relatorios/data/vendas_cadastradas.csv

@@ -22,4 +22,4 @@ def analisar_dados(df: pd.DataFrame):
         "maior_venda": maior_venda,
         "menor_venda": menor_venda,
         "vendas_por_mes": vendas_por_mes
-    }
+    }
